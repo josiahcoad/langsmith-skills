@@ -90,12 +90,14 @@ export ANTHROPIC_API_KEY=<your-key>   # For Anthropic models
 
 Then run your coding agent from the directory where you installed (for local installs) or from anywhere (for global installs).
 
-## Available Skills (3)
+## Available Skills (5)
 
 ### LangSmith
 - **langsmith-trace** - Query and export traces (includes helper scripts)
 - **langsmith-dataset** - Generate evaluation datasets from traces (includes helper scripts)
 - **langsmith-evaluator** - Create custom evaluators (includes helper scripts)
+- **langsmith-prompt-iteration** - Systematically improve a prompt against real production data: train/holdout datasets, judge alignment (Cohen's κ), anti-overfitting iteration, pairwise A/B
+- **langsmith-agent-optimizer** - Mine production agent sessions for concrete harness fixes: system-prompt changes, tool-description corrections, and missing capabilities
 
 **Note:** All skills include Python and TypeScript helper scripts for common operations.
 

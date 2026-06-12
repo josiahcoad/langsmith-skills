@@ -10,6 +10,8 @@ This project uses skills that contain up-to-date patterns and working reference 
 - **langsmith-trace** - Invoke for ANY trace querying or analysis
 - **langsmith-dataset** - Invoke for ANY dataset creation from traces
 - **langsmith-evaluator** - Invoke for ANY evaluator creation
+- **langsmith-prompt-iteration** - Invoke when systematically improving a prompt against production data (datasets, judge alignment, iteration, A/B)
+- **langsmith-agent-optimizer** - Invoke when improving a production agent from its traced sessions (harness fixes: prompt, tools, capabilities)
 
 ## Debugging Flow: Build → Trace → Dataset → Evaluate
 
