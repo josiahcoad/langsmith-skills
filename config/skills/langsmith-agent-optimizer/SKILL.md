@@ -224,6 +224,26 @@ finding is one concrete action:
   worse level — under-calling lets real issues slip.
 
 Recurring findings that survive a "fix" mean the root cause was misdiagnosed.
+
+### Verification discipline — evidence or silence
+
+A fix list with invented problems is worse than a short one: false positives erode
+trust in the whole report and burn engineering time on non-issues. Before a finding
+goes in the report:
+
+- **Two independent sessions minimum.** A pattern needs ≥2 distinct sessions (different
+  users or conversations) as evidence. One occurrence is a *hypothesis* — list it in a
+  separate "Hypotheses (single occurrence)" section or drop it, never as a finding.
+- **Re-read the cited sessions before writing the finding.** Does the evidence actually
+  show the pattern, or did you infer it from one ambiguous exchange? If you cannot quote
+  the exact failing exchange, you cannot report it.
+- **Distinguish recurring from transient.** A tool error that appears once and succeeds
+  on retry in the same session is operational noise, not a harness bug. The same error
+  across multiple users/sessions is a finding.
+- **Cite real run IDs.** Every finding lists the specific run IDs it rests on. A finding
+  whose evidence you cannot point to is speculation wearing a report's clothes.
+- **Don't pad.** Four verified findings beat seven where two are invented. Resist the
+  pull to make the report look thorough by widening it.
 </findings>
 
 <closing_the_loop>
